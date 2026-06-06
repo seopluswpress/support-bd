@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+pandas
+boto3
+python-dotenv
+pydantic
+pydantic-settings
+pdfplumber
+python-docx
